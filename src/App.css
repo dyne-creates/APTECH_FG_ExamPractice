@@ -1,0 +1,114 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  background-color: hsla(160, 100%, 75%, 0.578);
+  padding: 20px;
+}
+
+/* container for cards */
+.container {
+  width: 100%;
+  max-width: 1000px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* shared card style */
+.card,
+.add-card {
+  width: 100%;
+  max-width: 400px;
+  height: 400px;
+  padding: 20px;
+  border: 5px inset hsla(140, 99%, 50%, 0.605);
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.299);
+  display: flex;
+  flex-direction: column;
+}
+
+/* card title */
+.title {
+  margin-bottom: 10px;
+  border-bottom: 5px solid rgba(0, 0, 0, 0.501);
+  padding-bottom: 5px;
+}
+
+/* content area */
+.content {
+  flex: 1;
+}
+
+/* text styling */
+.content p {
+  margin-bottom: 5px;
+}
+
+.content span {
+  font-weight: 700;
+  font-size: 14pt;
+}
+
+/* subject list */
+ul {
+  list-style: none;
+  margin-bottom: 10px;
+}
+
+ul li {
+  margin-left: 20px;
+  background-color: blanchedalmond;
+  margin-bottom: 5px;
+  border-radius: 30px;
+  padding: 10px;
+  width: 90%;
+  transition: all 0.3s;
+}
+
+ul li:hover {
+  background-color: hsla(36, 100%, 90%, 0.737);
+  margin-left: 23px;
+}
+
+/* inputs styled like list items */
+input {
+  width: 90%;
+  margin-left: 20px;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 30px;
+  border: 1px solid hsla(182, 25%, 50%, 0.663);
+  background-color: blanchedalmond;
+  font-size: 11pt;
+}
+
+/* buttons */
+button {
+  padding: 7px 15px;
+  border-radius: 7px;
+  border: 1px solid hsla(182, 25%, 50%, 0.663);
+  background-color: blanchedalmond;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-left: 20px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background-color: hsla(36, 100%, 90%, 0.737);
+}
+
+/* add-card content spacing */
+.add-card .content {
+  display: flex;
+  flex-direction: column;
+}
